@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="250" viewBox="0 0 1000 250">
+<title>Animated ultrasonic distance detection concept</title>
+<defs><pattern id="g" width="25" height="25" patternUnits="userSpaceOnUse"><path d="M25 0H0V25" stroke="#233e4b" fill="none" stroke-width=".6"/></pattern><linearGradient id="board" x2="1" y2="1"><stop stop-color="#155e66"/><stop offset="1" stop-color="#123543"/></linearGradient></defs>
+<rect width="1000" height="250" rx="16" fill="#08151f"/><rect x="1" y="1" width="998" height="248" rx="15" fill="url(#g)" stroke="#285762"/>
+<g font-family="monospace">
+<text x="22" y="29" font-size="15" fill="#79e7d6" letter-spacing="2">02 / EMBEDDED SYSTEMS</text><text x="978" y="29" text-anchor="end" font-size="12" fill="#8ca8b3">CONCEPT ANIMATION</text><path d="M22 43H978" stroke="#29434d"/>
+<rect x="24" y="61" width="636" height="165" rx="9" fill="#0a202a" stroke="#2b5863"/>
+<rect x="52" y="91" width="145" height="105" rx="8" fill="url(#board)" stroke="#69a8ab" stroke-width="2"/>
+<g stroke="#b5c6cf" fill="#20323e"><circle cx="92" cy="143" r="24" stroke-width="5"/><circle cx="156" cy="143" r="24" stroke-width="5"/></g>
+<g fill="none" stroke="#5e818c"><circle cx="92" cy="143" r="14"/><circle cx="156" cy="143" r="14"/></g>
+<path d="M90 196v14m13-14v14m13-14v14m13-14v14" stroke="#d4b46d" stroke-width="3"/>
+<circle cx="68" cy="106" r="3" fill="#5eead4"><animate attributeName="opacity" values="1;.1;1" dur="2.5s" repeatCount="indefinite"/></circle>
+<g fill="none" stroke="#6ee7d3" stroke-width="2.5"><path d="M0-42Q40 0 0 42"><animateTransform attributeName="transform" type="translate" values="212 143;570 143" dur="2.5s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;1;.8;0" keyTimes="0;.15;.8;1" dur="2.5s" repeatCount="indefinite"/></path><path d="M0-37Q34 0 0 37"><animateTransform attributeName="transform" type="translate" values="212 143;570 143" begin=".5s" dur="2.5s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;.8;.6;0" dur="2.5s" begin=".5s" repeatCount="indefinite"/></path></g>
+<path d="M205 143H580" stroke="#44898a" stroke-dasharray="4 8" opacity=".5"/>
+<rect x="592" y="83" width="31" height="119" rx="6" fill="#334954" stroke="#8ca8b3" stroke-width="2"/>
+<g stroke="#688794" opacity=".8"><path d="M599 95l16 13M599 120l16 13M599 145l16 13M599 170l16 13"/></g>
+<text x="51" y="83" fill="#87b4bd" font-size="11">SENSOR</text><text x="583" y="78" fill="#87b4bd" font-size="11">OBJECT</text>
+<g transform="translate(680 61)"><rect width="296" height="165" rx="9" fill="#0a1c27" stroke="#2b5863"/><text x="19" y="28" font-size="12" fill="#9fb9c9">ULTRASONIC DETECTION</text><rect x="19" y="42" width="258" height="52" rx="6" fill="#103a35" stroke="#55aa98"/><text x="148" y="73" text-anchor="middle" fill="#9cf9b4" font-size="20" font-weight="bold">PULSE / ECHO</text><text x="19" y="117" fill="#8ca8b3" font-size="12">SIGNAL ACTIVITY</text><rect x="19" y="128" width="258" height="8" rx="4" fill="#263c46"/><rect x="19" y="128" width="10" height="8" rx="4" fill="#2dd4bf"><animate attributeName="width" values="10;258;10" dur="2.5s" repeatCount="indefinite"/></rect><text x="19" y="153" fill="#7196a4" font-size="10">ILLUSTRATIVE SIGNAL LOOP</text></g>
+</g></svg>
