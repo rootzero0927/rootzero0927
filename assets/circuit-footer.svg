@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="80" viewBox="0 0 1200 80">
+  <rect width="1200" height="80" rx="12" fill="#0b1824"/>
+  <g stroke="#2dd4bf" fill="none" stroke-width="2" opacity=".75"><path d="M0 20H200L220 40H380M0 60H130L150 40H220M1200 20H1000L980 40H820M1200 60H1070L1050 40H980"/><circle cx="380" cy="40" r="4"/><circle cx="820" cy="40" r="4"/></g>
+  <text x="600" y="47" text-anchor="middle" font-family="monospace" font-size="19" font-weight="bold" letter-spacing="3" fill="#99f6e4">BUILD. LEARN. ENGINEER.</text>
+</svg>
