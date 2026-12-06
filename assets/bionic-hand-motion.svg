@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 380" width="1000" height="380">
+<title>Animated concept sketch of an articulated bionic hand</title>
+<desc>A mechanical hand repeatedly opens and closes as a tracking indicator moves. This is a conceptual project illustration.</desc>
+<defs>
+<linearGradient id="metal" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#d1e2e5"/><stop offset=".45" stop-color="#7295a2"/><stop offset="1" stop-color="#364e5c"/></linearGradient>
+<linearGradient id="shell" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#244957"/><stop offset=".45" stop-color="#0c2835"/><stop offset="1" stop-color="#14212d"/></linearGradient>
+<pattern id="grid" width="25" height="25" patternUnits="userSpaceOnUse"><path d="M25 0H0V25" fill="none" stroke="#25424c" stroke-width=".6"/></pattern>
+</defs>
+<rect width="1000" height="380" rx="18" fill="#08151f"/><rect x="1" y="1" width="998" height="378" rx="17" fill="url(#grid)" stroke="#285762"/>
+<g font-family="monospace">
+<text x="24" y="34" fill="#79e7d6" font-size="15" letter-spacing="2">01 / ROBOTICS LAB</text><text x="976" y="34" text-anchor="end" fill="#8ca8b3" font-size="13">CONCEPT ANIMATION</text>
+<path d="M24 48H976" stroke="#29434d"/>
+<rect x="24" y="66" width="652" height="276" rx="10" fill="#091c27" fill-opacity=".72" stroke="#2b5863"/>
+<g transform="translate(8 0)">
+<g stroke="#5eead4" opacity=".5" fill="none" stroke-width="1"><path d="M54 95h28m-28 0v28m578-28h-28m28 0v28M54 310h28m-28 0v-28m578 28h-28m28 0v-28"/><path stroke-dasharray="5 6" d="M54 200H614M350 80V325"/></g>
+<path d="M67 161L105 145H220L268 161V244L220 258H105L67 240Z" fill="url(#shell)" stroke="#668a99" stroke-width="2"/>
+<path d="M94 174H212L241 189V217L212 233H94Z" fill="#203a48" stroke="#5a8090"/>
+<g fill="#0a202b" stroke="#5d8a97"><rect x="109" y="184" width="20" height="39" rx="4"/><rect x="137" y="184" width="20" height="39" rx="4"/><rect x="165" y="184" width="20" height="39" rx="4"/><rect x="193" y="184" width="20" height="39" rx="4"/></g>
+<path d="M86 160V244M228 160V244" stroke="#8da6b0" stroke-width="3"/>
+<circle cx="94" cy="158" r="4" fill="#9edbd5"/><circle cx="94" cy="246" r="4" fill="#9edbd5"/>
+<rect x="260" y="183" width="62" height="40" rx="13" fill="url(#metal)" stroke="#89a9b3" stroke-width="2"/>
+<g transform="translate(310 203)"><g><animateTransform attributeName="transform" type="rotate" values="0;0;-7;-7;0" keyTimes="0;.15;.5;.72;1" dur="4s" repeatCount="indefinite"/>
+<path d="M0-42L30-55 113-49 143-31 143 34 113 49 30 50 0 28Z" fill="url(#shell)" stroke="#7ca2ad" stroke-width="2"/>
+<path d="M20-24L42-39 100-37 118-20 118 20 100 34 42 34 20 14Z" fill="#101f2c" stroke="#5898a0"/>
+<path d="M35-12H94L112 1 94 18H35Z" fill="#28656c" stroke="#54b6b1"/>
+<g fill="#4debd7"><circle cx="47" cy="1" r="3"/><circle cx="61" cy="1" r="3"/><circle cx="75" cy="1" r="3"><animate attributeName="opacity" values="1;.2;1" dur="1s" repeatCount="indefinite"/></circle></g>
+<g transform="translate(144 -36)">
+  <g><animateTransform attributeName="transform" type="rotate" values="0 0 0;0 0 0;23 0 0;23 0 0;0 0 0" keyTimes="0;.15;.5;.72;1" dur="4s" repeatCount="indefinite"/>
+    <rect x="0" y="-9" width="46.410000000000004" height="18" rx="8" fill="url(#metal)" stroke="#6a9ba8" stroke-width="1.5"/>
+    <g transform="translate(46.410000000000004 0)"><g><animateTransform attributeName="transform" type="rotate" values="0;0;55;55;0" keyTimes="0;.15;.5;.72;1" dur="4s" repeatCount="indefinite"/><rect x="0" y="-8" width="26.389999999999997" height="16" rx="7" fill="url(#metal)" stroke="#638b97"/><g transform="translate(26.389999999999997 0)"><g><animateTransform attributeName="transform" type="rotate" values="0;0;28;28;0" keyTimes="0;.15;.5;.72;1" dur="4s" repeatCount="indefinite"/><rect x="0" y="-7" width="18.2" height="14" rx="7" fill="#d3e4e9" stroke="#6d929d"/><circle cx="0" cy="0" r="4" fill="#112e39" stroke="#65e4ce"/></g></g><circle cx="0" cy="0" r="5.5" fill="#112e39" stroke="#65e4ce"/></g></g>
+    <circle cx="0" cy="0" r="6" fill="#10232e" stroke="#58cdbb" stroke-width="1.5"/>
+  </g>
+</g><g transform="translate(144 -12)">
+  <g><animateTransform attributeName="transform" type="rotate" values="0 0 0;0 0 0;31 0 0;31 0 0;0 0 0" keyTimes="0;.15;.5;.72;1" dur="4s" repeatCount="indefinite"/>
+    <rect x="0" y="-9" width="57.120000000000005" height="18" rx="8" fill="url(#metal)" stroke="#6a9ba8" stroke-width="1.5"/>
+    <g transform="translate(57.120000000000005 0)"><g><animateTransform attributeName="transform" type="rotate" values="0;0;55;55;0" keyTimes="0;.15;.5;.72;1" dur="4s" repeatCount="indefinite"/><rect x="0" y="-8" width="32.48" height="16" rx="7" fill="url(#metal)" stroke="#638b97"/><g transform="translate(32.48 0)"><g><animateTransform attributeName="transform" type="rotate" values="0;0;28;28;0" keyTimes="0;.15;.5;.72;1" dur="4s" repeatCount="indefinite"/><rect x="0" y="-7" width="22.400000000000002" height="14" rx="7" fill="#d3e4e9" stroke="#6d929d"/><circle cx="0" cy="0" r="4" fill="#112e39" stroke="#65e4ce"/></g></g><circle cx="0" cy="0" r="5.5" fill="#112e39" stroke="#65e4ce"/></g></g>
+    <circle cx="0" cy="0" r="6" fill="#10232e" stroke="#58cdbb" stroke-width="1.5"/>
+  </g>
+</g><g transform="translate(144 12)">
+  <g><animateTransform attributeName="transform" type="rotate" values="0 0 0;0 0 0;39 0 0;39 0 0;0 0 0" keyTimes="0;.15;.5;.72;1" dur="4s" repeatCount="indefinite"/>
+    <rect x="0" y="-9" width="53.550000000000004" height="18" rx="8" fill="url(#metal)" stroke="#6a9ba8" stroke-width="1.5"/>
+    <g transform="translate(53.550000000000004 0)"><g><animateTransform attributeName="transform" type="rotate" values="0;0;55;55;0" keyTimes="0;.15;.5;.72;1" dur="4s" repeatCount="indefinite"/><rect x="0" y="-8" width="30.45" height="16" rx="7" fill="url(#metal)" stroke="#638b97"/><g transform="translate(30.45 0)"><g><animateTransform attributeName="transform" type="rotate" values="0;0;28;28;0" keyTimes="0;.15;.5;.72;1" dur="4s" repeatCount="indefinite"/><rect x="0" y="-7" width="21" height="14" rx="7" fill="#d3e4e9" stroke="#6d929d"/><circle cx="0" cy="0" r="4" fill="#112e39" stroke="#65e4ce"/></g></g><circle cx="0" cy="0" r="5.5" fill="#112e39" stroke="#65e4ce"/></g></g>
+    <circle cx="0" cy="0" r="6" fill="#10232e" stroke="#58cdbb" stroke-width="1.5"/>
+  </g>
+</g><g transform="translate(141 35)">
+  <g><animateTransform attributeName="transform" type="rotate" values="0 0 0;0 0 0;47 0 0;47 0 0;0 0 0" keyTimes="0;.15;.5;.72;1" dur="4s" repeatCount="indefinite"/>
+    <rect x="0" y="-9" width="40.29" height="18" rx="8" fill="url(#metal)" stroke="#6a9ba8" stroke-width="1.5"/>
+    <g transform="translate(40.29 0)"><g><animateTransform attributeName="transform" type="rotate" values="0;0;55;55;0" keyTimes="0;.15;.5;.72;1" dur="4s" repeatCount="indefinite"/><rect x="0" y="-8" width="22.91" height="16" rx="7" fill="url(#metal)" stroke="#638b97"/><g transform="translate(22.91 0)"><g><animateTransform attributeName="transform" type="rotate" values="0;0;28;28;0" keyTimes="0;.15;.5;.72;1" dur="4s" repeatCount="indefinite"/><rect x="0" y="-7" width="15.8" height="14" rx="7" fill="#d3e4e9" stroke="#6d929d"/><circle cx="0" cy="0" r="4" fill="#112e39" stroke="#65e4ce"/></g></g><circle cx="0" cy="0" r="5.5" fill="#112e39" stroke="#65e4ce"/></g></g>
+    <circle cx="0" cy="0" r="6" fill="#10232e" stroke="#58cdbb" stroke-width="1.5"/>
+  </g>
+</g>
+<g transform="translate(37 -42)"><g><animateTransform attributeName="transform" type="rotate" values="-12;-12;22;22;-12" keyTimes="0;.15;.5;.72;1" dur="4s" repeatCount="indefinite"/><path d="M0 0L-4-35 16-71" stroke="#71a3ac" stroke-width="15" stroke-linecap="round" stroke-linejoin="round"/><path d="M0 0L-4-35 16-71" stroke="#b4cdd3" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/><circle cx="-4" cy="-35" r="6" fill="#0e2735" stroke="#6ee7d3"/><circle cx="0" cy="0" r="6" fill="#10232e" stroke="#6ee7d3"/></g></g>
+<circle r="18" fill="url(#metal)" stroke="#b9d5da" stroke-width="2"/><circle r="8" fill="#183a46" stroke="#6ee7d3" stroke-width="2"/>
+</g></g>
+</g>
+<g font-size="12" fill="#87b4bd"><text x="45" y="326">FOREARM  /  WRIST  /  ARTICULATED HAND</text></g>
+<g transform="translate(698 66)"><rect width="278" height="276" rx="10" fill="#0a1c27" stroke="#2a5963"/>
+<text x="18" y="30" font-size="14" letter-spacing="1.5" fill="#b3f4e9">MOTION TRACKING</text><circle cx="252" cy="25" r="4" fill="#5eead4"><animate attributeName="opacity" values="1;.25;1" dur="1.4s" repeatCount="indefinite"/></circle>
+<path d="M18 46H260" stroke="#2a5963"/>
+<rect x="18" y="62" width="242" height="83" rx="5" fill="#101d28" stroke="#28444d"/>
+<path d="M30 118H250M30 92H250" stroke="#213f4b" stroke-dasharray="4 4"/>
+<path d="M30 117H65Q80 117 92 91T125 72H162Q180 72 192 89T228 117H250" stroke="#50e1c8" stroke-width="2.5" fill="none"/>
+<circle r="4" fill="#b9fff2"><animateMotion dur="4s" path="M30 117H65Q80 117 92 91T125 72H162Q180 72 192 89T228 117H250" repeatCount="indefinite"/></circle>
+<text x="18" y="169" font-size="12" fill="#8da9b6">GRIP SEQUENCE</text><rect x="18" y="181" width="242" height="9" rx="4" fill="#233946"/><rect x="18" y="181" width="30" height="9" rx="4" fill="#2dd4bf"><animate attributeName="width" values="30;30;242;242;30" keyTimes="0;.15;.5;.72;1" dur="4s" repeatCount="indefinite"/></rect>
+<text x="18" y="220" font-size="12" fill="#8da9b6">OPEN  ↔  CLOSE</text><text x="18" y="246" fill="#6ee7d3" font-size="14">LOOP / DEMO</text>
+</g><text x="24" y="365" fill="#7196a4" font-size="11" letter-spacing="1.1">DESIGN STUDY  •  COMPUTER VISION  •  KINEMATICS</text>
+</g>
+</svg>
