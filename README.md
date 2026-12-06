@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="assets/circuit-header.svg" width="100%" alt="rootzero0927 — Computer engineering, hardware and software" />
+  <img src="assets/circuit-header.svg?animated=1" width="100%" alt="rootzero0927 — Computer engineering, hardware and software" />
 
   <br />
 
@@ -21,11 +21,15 @@ I'm an aspiring computer engineer exploring the intersection of hardware, softwa
 
 An articulated bionic hand project combining mechanical design, computer vision, and kinematics. Currently developing the tracking and control software.
 
+<picture><img src="assets/bionic-hand-motion.svg" width="100%" alt="Animated bionic hand concept: articulated fingers close and reopen, with a synchronized motion tracking display" /></picture>
+
 ### [Arduino Ultrasonic Detection System](https://github.com/rootzero0927/First-Time-Arduino-Based-Distance-Security-Measure-Project)
 
 **Embedded C++ · Arduino · Electronics**
 
 An ultrasonic proximity detection prototype using an LCD and buzzer to communicate distance and detection events.
+
+<picture><img src="assets/ultrasonic-motion.svg" width="100%" alt="Animated illustration of ultrasonic pulses traveling from a sensor toward an object" /></picture>
 
 ### Mechanical CAD Portfolio
 
