@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="assets/circuit-header.svg?animated=1" width="100%" alt="rootzero0927 — Computer engineering, hardware and software" />
+  <img src="assets/circuit-header-motion.svg" width="100%" alt="rootzero0927 — Computer engineering, hardware and software" />
 
   <br />
 
